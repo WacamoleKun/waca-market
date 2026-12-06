@@ -51,17 +51,17 @@
     },
     {
       "packageName": "com.darkdeveloper.kawaiianimes",
-      "versionCode": 29,
-      "versionName": "2.1.3",
-      "sizeBytes": 67247829,
-      "sha256": "250f72d1989d580883e0d76e6a771af7151e05c3fe27b4b2e52b990b0f9f8025",
+      "versionCode": 30,
+      "versionName": "2.1.4",
+      "sizeBytes": 26808915,
+      "sha256": "8a6e964e2f84858bdfdf9c93645bbc9fd0659e009b6aca0b309f202d76f5b95e",
       "name": "KawaiiAnimes",
       "description": "App para ver anime FHD GRATIS mod by: NF",
       "category": "TV",
       "displayGroup": "basic",
       "featured": false,
-      "apkUrl": "https://github.com/WacamoleKun/waca-market/releases/download/catalogo/KawaiiAnimes-2.1.3-250f72d1989d.apk",
-      "artworkUrl": "https://github.com/WacamoleKun/waca-market/releases/download/catalogo/KawaiiAnimes-250f72d1989d.png"
+      "apkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/apps/com.darkdeveloper.kawaiianimes-30-8a6e964e2f84.apk",
+      "artworkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/banners/com.darkdeveloper.kawaiianimes-3753cb27-d435-45f6-a34c-59911f8fab02.png"
     },
     {
       "packageName": "io.gh.reisxd.tizentube.fortaleza",
