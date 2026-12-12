@@ -112,6 +112,20 @@
       "artworkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/banners/com.tivo.wfix-2fcf0dc4-55fb-4b1e-8754-4290c43d0134.png",
       "featured": false,
       "apkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/apps/com.tivo.wfix-10208-0c1843b4a045.apk"
+    },
+    {
+      "packageName": "com.wacatech.wacadgo",
+      "versionCode": 4,
+      "versionName": "0.4-wacamole",
+      "sizeBytes": 905683,
+      "sha256": "75b5351cd67b8b9a9f8b35f1834a317ed9505378410a0a5ba934039e6e6b204d",
+      "name": "WacaDgo-0.4",
+      "description": "WacaDGO sirve para fixear el control remoto de los decodificadores de Directv",
+      "category": "TV",
+      "displayGroup": "technical",
+      "artworkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/banners/com.wacatech.wacadgo-1ee7bf86-ac49-4ce5-9ba7-c903b9c81dd9.webp",
+      "featured": false,
+      "apkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/apps/com.wacatech.wacadgo-4-75b5351cd67b.apk"
     }
   ]
 }
