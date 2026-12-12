@@ -91,5 +91,12 @@
       "featured": false,
       "apkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/apps/com.fralegon.chiletv-35-99185141c9dc.apk"
     }
-  ]
+  ],
+  "technicalPin": {
+    "algorithm": "pbkdf2-sha256",
+    "iterations": 210000,
+    "salt": "b59200831d273af48166a8ab4c1ff431",
+    "hash": "66c2a3e2a6831608bfcd487d10d477914014a438901d1ab40e2e23f8ba8fd4e2"
+  },
+  "technicalApps": []
 }
