@@ -98,5 +98,20 @@
     "salt": "b59200831d273af48166a8ab4c1ff431",
     "hash": "66c2a3e2a6831608bfcd487d10d477914014a438901d1ab40e2e23f8ba8fd4e2"
   },
-  "technicalApps": []
+  "technicalApps": [
+    {
+      "packageName": "com.tivo.wfix",
+      "versionCode": 10208,
+      "versionName": "1.2.8-tv",
+      "sizeBytes": 4766181,
+      "sha256": "0c1843b4a0456c5ef9d171fcf3160a97a3e70642980cb8019fd5d16183d00199",
+      "name": "Wfix-1.2.8",
+      "description": "Wfix es una herramienta  para administrar, desinstalar y restaurar aplicaciones en decodificadores Android TV con el control remoto.",
+      "category": "TV",
+      "displayGroup": "technical",
+      "artworkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/banners/com.tivo.wfix-2fcf0dc4-55fb-4b1e-8754-4290c43d0134.png",
+      "featured": false,
+      "apkUrl": "https://raw.githubusercontent.com/WacamoleKun/waca-market/main/apps/com.tivo.wfix-10208-0c1843b4a045.apk"
+    }
+  ]
 }
